@@ -2,28 +2,32 @@
 class Solution {
 public:
     bool isValid(string s) {
-        while (true) {
-            int n = s.size();
 
-            size_t pos = s.find("()");
-            if (pos != string::npos) {
-                s.erase(pos, 2);
-                continue;
-            }
+        stack<char> st;
 
-            pos = s.find("{}");
-            if (pos != string::npos) {
-                s.erase(pos, 2);
-                continue;
-            }
+        for (char ch : s) {
 
-            pos = s.find("[]");
-            if (pos != string::npos) {
-                s.erase(pos, 2);
-                continue;
+            if (ch == '(' || ch == '{' || ch == '[') {
+                st.push(ch);
             }
-            break;
+            else {
+
+                if (st.empty())
+                    return false;
+
+                char top = st.top();
+                st.pop();
+
+                if (ch == ')' && top != '(')
+                    return false;
+
+                if (ch == '}' && top != '{')
+                    return false;
+
+                if (ch == ']' && top != '[')
+                    return false;
+            }
         }
-        return s.empty();
+        return st.empty();
     }
 };
