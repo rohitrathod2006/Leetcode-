@@ -184,6 +184,7 @@
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
 | [0692-top-k-frequent-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
@@ -191,11 +192,13 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0042-trapping-rain-water) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Union-Find
 |  |
