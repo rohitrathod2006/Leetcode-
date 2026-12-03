@@ -1,41 +1,41 @@
-
 class Solution {
 public:
     string multiply(string num1, string num2) {
 
-        int n = num1.size();
-        int m = num2.size();
-
         if (num1 == "0" || num2 == "0")
             return "0";
 
-        vector<int> result(n + m, 0);
+        int n = num1.size();
+        int m = num2.size();
+        vector<int> res(n + m, 0);
 
         for (int i = n - 1; i >= 0; i--) {
 
             for (int j = m - 1; j >= 0; j--) {
 
-                int mul = (num1[i] - '0') *
-                          (num2[j] - '0');
+                int a = num1[i] - '0';
+                int b = num2[j] - '0';
 
-                int sum = mul + result[i + j + 1];
+                int pos1 = i + j;
+                int pos2 = i + j + 1;
 
-                result[i + j + 1] = sum % 10;
+                int sum = a * b + res[pos2];
 
-                result[i + j] += sum / 10;
+                res[pos2] = sum % 10;
+                res[pos1] += sum / 10;
             }
         }
 
-        string ans = "";
+        string ans;
+        int i = 0;
 
-        for (int digit : result) {
+        while (i < res.size() && res[i] == 0)
+            i++;
 
-            if (ans.empty() && digit == 0)
-                continue;
-
-            ans += to_string(digit);
+        while (i < res.size()) {
+            ans += to_string(res[i]);
+            i++;
         }
-
         return ans;
     }
 };
