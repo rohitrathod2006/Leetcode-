@@ -166,6 +166,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0059-spiral-matrix-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -185,6 +186,7 @@
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
 | [0692-top-k-frequent-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
@@ -216,6 +218,7 @@
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
