@@ -13,6 +13,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0059-spiral-matrix-ii) |
@@ -72,6 +73,7 @@
 | [0015-3sum](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0088-merge-sorted-array) |
@@ -98,6 +100,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0169-majority-element) |
@@ -187,6 +190,7 @@
 | [0008-string-to-integer-atoi](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
 | [0692-top-k-frequent-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
