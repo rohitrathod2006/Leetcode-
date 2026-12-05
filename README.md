@@ -191,6 +191,7 @@
 | [0020-valid-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0058-length-of-last-word) |
 | [0692-top-k-frequent-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
