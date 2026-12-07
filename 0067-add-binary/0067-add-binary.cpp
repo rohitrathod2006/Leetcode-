@@ -9,21 +9,19 @@ public:
 
         while (i >= 0 || j >= 0 || carry) {
 
-            int sum = carry;
+            int x = 0, y = 0;
 
-            if (i >= 0) {
-                sum += a[i] - '0';
-                i--;
-            }
+            if (i >= 0)
+                x = a[i--] - '0';
 
-            if (j >= 0) {
-                sum += b[j] - '0';
-                j--;
-            }
+            if (j >= 0)
+                y = b[j--] - '0';
 
-            ans += (sum % 2) + '0';
+            int sum = x ^ y ^ carry;
 
-            carry = sum / 2;
+            carry = (x & y) | (x & carry) | (y & carry);
+
+            ans += char('0' + sum);
         }
         reverse(ans.begin(), ans.end());
 
