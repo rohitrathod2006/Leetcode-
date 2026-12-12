@@ -1,44 +1,45 @@
 class Solution {
 public:
     int calculate(string s) {
-        int i = 0;
-        return solve(s, i);
-    }
+        stack<long long> st;
+        long long result = 0;
+        long long num = 0;
+        long long sign = 1;
 
-    int solve(string& s, int& i) {
-        long result = 0;
-        long num = 0;
-        int sign = 1;
-
-        while (i < s.size()) {
+        for (int i = 0; i < s.size(); i++) {
             char ch = s[i];
 
             if (isdigit(ch)) {
-                num = 0;
-                while (i < s.size() && isdigit(s[i])) {
-                    num = num * 10 + (s[i] - '0');
-                    i++;
-                }
-                result += sign * num;
-                continue;
-
-            } 
+                num = num * 10 + (ch - '0');
+            }
             else if (ch == '+') {
+                result += sign * num;
+                num = 0;
                 sign = 1;
             }
-             else if (ch == '-') {
+            else if (ch == '-') {
+                result += sign * num;
+                num = 0;
                 sign = -1;
             }
-             else if (ch == '(') {
-                i++;
-                long val = solve(s, i);
-                result += sign * val;
+            else if (ch == '(') {
+                st.push(result);
+                st.push(sign);
+
+                result = 0;
+                sign = 1;
             }
-             else if (ch == ')') {
-                return result;
+            else if (ch == ')') {
+                result += sign * num;
+                num = 0;
+
+                result *= st.top();
+                st.pop();
+
+                result += st.top();
+                st.pop();
             }
-            i++;
         }
-        return result;
+        return result + sign * num;
     }
 };
