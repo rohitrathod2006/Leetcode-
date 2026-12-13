@@ -1,80 +1,53 @@
 
 class Solution {
 public:
-    int i = 0;
-    string s;
+    int calculate(string s) {
 
-    void skipSpaces() {
-        while (i < s.size() && s[i] == ' ') {
-            i++;
-        }
-    }
-
-    long long parseNumber() {
-        skipSpaces();
-
+        stack<long long> st;
         long long num = 0;
+        char op = '+';
 
-        while (i < s.size() && isdigit(s[i])) {
-            num = num * 10 + (s[i] - '0');
-            i++;
-        }
+        for (int i = 0; i < s.size(); i++) {
 
-        return num;
-    }
+            char ch = s[i];
 
-    long long parseTerm() {
-        long long num = parseNumber();
-
-        while (true) {
-            skipSpaces();
-
-            if (i >= s.size() ||
-                (s[i] != '*' && s[i] != '/')) {
-                break;
+            if (isdigit(ch)) {
+                num = num * 10 + (ch - '0');
             }
 
-            char op = s[i++];
-            long long nextNum = parseNumber();
+            if ((!isdigit(ch) && ch != ' ') ||
+                i == s.size() - 1) {
 
-            if (op == '*') {
-                num *= nextNum;
-            }
-            else {
-                num /= nextNum;
-            }
-        }
-        return num;
-    }
+                if (op == '+') {
+                    st.push(num);
+                }
+                else if (op == '-') {
+                    st.push(-num);
+                }
+                else if (op == '*') {
+                    long long top = st.top();
+                    st.pop();
 
-    long long parseExpression() {
-        long long result = parseTerm();
+                    st.push(top * num);
+                }
+                else if (op == '/') {
+                    long long top = st.top();
+                    st.pop();
 
-        while (true) {
-            skipSpaces();
+                    st.push(top / num);
+                }
 
-            if (i >= s.size() ||
-                (s[i] != '+' && s[i] != '-')) {
-                break;
-            }
-
-            char op = s[i++];
-            long long nextNum = parseTerm();
-
-            if (op == '+') {
-                result += nextNum;
-            }
-            else {
-                result -= nextNum;
+                op = ch;
+                num = 0;
             }
         }
-        return result;
-    }
 
-    int calculate(string str) {
-        s = str;
-        i = 0;
+        long long ans = 0;
 
-        return (int)parseExpression();
+        while (!st.empty()) {
+            ans += st.top();
+            st.pop();
+        }
+        return (int)ans;
     }
 };
