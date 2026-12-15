@@ -197,6 +197,7 @@
 | [0224-basic-calculator](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0227-basic-calculator-ii) |
 | [0273-integer-to-english-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0273-integer-to-english-words) |
+| [0394-decode-string](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0394-decode-string) |
 | [0692-top-k-frequent-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/2496-maximum-value-of-a-string-in-an-array) |
@@ -208,6 +209,7 @@
 | [0042-trapping-rain-water](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0227-basic-calculator-ii) |
+| [0394-decode-string](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0394-decode-string) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 ## Bracket Sequences
 |  |
@@ -292,4 +294,5 @@
 | ------- |
 | [0224-basic-calculator](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0224-basic-calculator) |
 | [0273-integer-to-english-words](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0273-integer-to-english-words) |
+| [0394-decode-string](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
