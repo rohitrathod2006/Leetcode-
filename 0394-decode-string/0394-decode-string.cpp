@@ -1,37 +1,43 @@
 
 class Solution {
 public:
-    string decodeString(string s) {
-        while (s.find(']') != string::npos) {
+    string solve(string &s, int &i) {
+        string result = "";
+        int num = 0;
 
-            int end = s.find(']');
-            int start = end;
+        while (i < s.size()) {
+            char ch = s[i];
 
-            while (s[start] != '[') {
-                start--;
+            if (isdigit(ch)) {
+                num = num * 10 + (ch - '0');
+                i++;
             }
 
-            string sub = s.substr(start + 1,
-                                  end - start - 1);
+            else if (ch == '[') {
+                i++;
 
-            int j = start - 1;
-            int k = 0;
-            int power = 1;
+                string decoded = solve(s, i);
 
-            while (j >= 0 && isdigit(s[j])) {
-                k += (s[j] - '0') * power;
-                power *= 10;
-                j--;
+                for (int j = 0; j < num; j++) {
+                    result += decoded;
+                }
+                num = 0;
             }
 
-            string repeated = "";
-
-            for (int i = 0; i < k; i++) {
-                repeated += sub;
+            else if (ch == ']') {
+                i++;
+                return result;
             }
-
-            s.replace(j + 1, end - j, repeated);
+            else {
+                result += ch;
+                i++;
+            }
         }
-        return s;
+        return result;
+    }
+
+    string decodeString(string s) {
+        int i = 0;
+        return solve(s, i);
     }
 };
