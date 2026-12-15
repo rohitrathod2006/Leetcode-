@@ -2,11 +2,11 @@
 class Solution {
 public:
     vector<string> below20 = {
-        "", "One", "Two", "Three", "Four", "Five",
-        "Six", "Seven", "Eight", "Nine", "Ten",
-        "Eleven", "Twelve", "Thirteen", "Fourteen",
-        "Fifteen", "Sixteen", "Seventeen", "Eighteen",
-        "Nineteen"
+        "", "One", "Two", "Three", "Four",
+        "Five", "Six", "Seven", "Eight", "Nine",
+        "Ten", "Eleven", "Twelve", "Thirteen",
+        "Fourteen", "Fifteen", "Sixteen",
+        "Seventeen", "Eighteen", "Nineteen"
     };
 
     vector<string> tens = {
@@ -19,29 +19,35 @@ public:
     };
 
     string convert(int num) {
-        string s;
+        string result;
 
         if (num >= 100) {
-            s += below20[num / 100] + " Hundred ";
+            result += below20[num / 100] + " Hundred";
             num %= 100;
+
+            if (num > 0)
+                result += " ";
         }
 
         if (num >= 20) {
-            s += tens[num / 10] + " ";
+            result += tens[num / 10];
             num %= 10;
+
+            if (num > 0)
+                result += " ";
         }
 
         if (num > 0) {
-            s += below20[num] + " ";
+            result += below20[num];
         }
-        return s;
+        return result;
     }
 
     string numberToWords(int num) {
         if (num == 0)
             return "Zero";
 
-        stack<string> st;
+        vector<string> parts;
         int i = 0;
 
         while (num > 0) {
@@ -50,26 +56,27 @@ public:
             if (chunk != 0) {
                 string part = convert(chunk);
 
-                if (scale[i] != "")
-                    part += scale[i] + " ";
+                if (scale[i] != "") {
+                    part += " " + scale[i];
+                }
 
-                st.push(part);
+                parts.push_back(part);
             }
 
             num /= 1000;
             i++;
         }
 
+        reverse(parts.begin(), parts.end());
+
         string result;
 
-        while (!st.empty()) {
-            result += st.top();
-            st.pop();
+        for (int j = 0; j < parts.size(); j++) {
+            if (j > 0)
+                result += " ";
+
+            result += parts[j];
         }
-
-        if (!result.empty())
-            result.pop_back();
-
         return result;
     }
 };
