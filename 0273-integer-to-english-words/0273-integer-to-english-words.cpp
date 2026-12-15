@@ -14,41 +14,60 @@ public:
         "Fifty", "Sixty", "Seventy", "Eighty", "Ninety"
     };
 
+    vector<string> scale = {
+        "", "Thousand", "Million", "Billion"
+    };
+
     string convert(int num) {
-        if (num == 0)
-            return "";
+        string s;
 
-        if (num < 20)
-            return below20[num] + " ";
+        if (num >= 100) {
+            s += below20[num / 100] + " Hundred ";
+            num %= 100;
+        }
 
-        if (num < 100)
-            return tens[num / 10] + " " + convert(num % 10);
+        if (num >= 20) {
+            s += tens[num / 10] + " ";
+            num %= 10;
+        }
 
-        return below20[num / 100] + " Hundred " +
-               convert(num % 100);
+        if (num > 0) {
+            s += below20[num] + " ";
+        }
+        return s;
     }
 
     string numberToWords(int num) {
         if (num == 0)
             return "Zero";
 
-        vector<string> scale = {
-            "", "Thousand", "Million", "Billion"
-        };
-
-        string result = "";
+        stack<string> st;
         int i = 0;
 
         while (num > 0) {
             int chunk = num % 1000;
 
             if (chunk != 0) {
-                result = convert(chunk) + scale[i] + " " + result;
+                string part = convert(chunk);
+
+                if (scale[i] != "")
+                    part += scale[i] + " ";
+
+                st.push(part);
             }
+
             num /= 1000;
             i++;
         }
-        while (!result.empty() && result.back() == ' ')
+
+        string result;
+
+        while (!st.empty()) {
+            result += st.top();
+            st.pop();
+        }
+
+        if (!result.empty())
             result.pop_back();
 
         return result;
