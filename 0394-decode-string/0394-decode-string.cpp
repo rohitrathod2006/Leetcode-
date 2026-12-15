@@ -1,43 +1,42 @@
 
 class Solution {
 public:
-    string solve(string &s, int &i) {
-        string result = "";
+    string decodeString(string s) {
+        stack<int> numStack;
+        stack<string> strStack;
+        string curr = "";
         int num = 0;
 
-        while (i < s.size()) {
-            char ch = s[i];
+        for (char ch : s) {
 
             if (isdigit(ch)) {
                 num = num * 10 + (ch - '0');
-                i++;
             }
 
             else if (ch == '[') {
-                i++;
+                numStack.push(num);
+                strStack.push(curr);
 
-                string decoded = solve(s, i);
-
-                for (int j = 0; j < num; j++) {
-                    result += decoded;
-                }
                 num = 0;
+                curr = "";
             }
 
             else if (ch == ']') {
-                i++;
-                return result;
+                int repeat = numStack.top();
+                numStack.pop();
+
+                string prev = strStack.top();
+                strStack.pop();
+
+                for (int i = 0; i < repeat; i++) {
+                    prev += curr;
+                }
+                curr = prev;
             }
             else {
-                result += ch;
-                i++;
+                curr += ch;
             }
         }
-        return result;
-    }
-
-    string decodeString(string s) {
-        int i = 0;
-        return solve(s, i);
+        return curr;
     }
 };
