@@ -193,6 +193,7 @@
 | [0043-multiply-strings](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/rohitmrathod2960-wq/Leetcode-/tree/master/0227-basic-calculator-ii) |
